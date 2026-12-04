@@ -1,4 +1,10 @@
-# Gas Turbine ML Dashboard
+# Final Assignment IA
+- Javier D Saavedra M 624198 ITC
+- Diego Bruno Jiménez  Velázquez 673609 IMT
+
+- **Profesor:** Dr. Eduardo Emmanuel Rodríguez López
+# Honor Pledge
+We hereby affirm that we have done this activity with academic integrity.
 
 ## Setup
 
