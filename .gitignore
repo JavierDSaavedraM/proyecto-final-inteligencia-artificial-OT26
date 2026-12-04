@@ -1,0 +1,4 @@
+*.zip
+artifacts/
+.venv/
+*__pycache__/
