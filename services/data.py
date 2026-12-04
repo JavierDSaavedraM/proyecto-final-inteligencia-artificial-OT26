@@ -1,5 +1,9 @@
+from pathlib import Path
 import pandas as pd
 import streamlit as st
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = PROJECT_ROOT / "data" / "gt_full.csv"
 
 TARGETS = ["TEY", "CO", "NOX"]
 AMBIENT_FEATURES = ["AT", "AP", "AH"]
@@ -8,7 +12,9 @@ FEATURES = AMBIENT_FEATURES + PROCESS_FEATURES
 
 @st.cache_data
 def load_raw_dataset():
-    return pd.read_csv(r".\data\gt_full.csv")
+    if not DATA_PATH.exists():
+        raise FileNotFoundError(f"Dataset not found at {DAtA_PATH}")
+    return pd.read_csv(DATA_PATH)
 
 @st.cache_data
 def load_dataset():

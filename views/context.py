@@ -1,6 +1,8 @@
 import streamlit as st
+from datetime import date
 
 st.title("Artificial Intelligence Final Exam")
+today = date.today()
 
 with st.container(border=True):
     col1, col2 = st.columns(2)
@@ -12,7 +14,7 @@ with st.container(border=True):
               - Diego Bruno Jiménez  Velázquez 673609 IMT
             """)
     with col2:
-        st.write("Date: 01/12/2026")
+        st.write(f"Date: {today}")
     st.subheader("Honor Pledge")
     st.write("We hereby affirm that we have done this activity with academic integrity.")
     st.subheader("References")
