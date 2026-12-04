@@ -37,7 +37,7 @@ with st.spinner("Loading data and drawing graphs ..."):
 
     with st.container(border=True):
         st.subheader("Process Variables vs Target")
-        if target == "TEY":
+        if target == "TEY" and target in PROCESS_FEATURES:
             PROCESS_FEATURES.remove(target)
         try: 
             data = get_process_features(target)

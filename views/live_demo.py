@@ -30,10 +30,10 @@ if "training_results" in st.session_state:
         tit = c6.slider("Turbine inlet temperature (TIT)", 999.0, 1200, 1081.42)
         tat = c7.slider("Turbine after temperature (TAT)", 511, 550, 546.16)
         cdp = c8.slider("Compressor discharge pressure (CDP)", 9.16, 15.16, 12.06)
-        units =  "mg/m3"
+        units =  "MWH"
         if target != "TEY":
             tey = c9.slider( "Turbine energy yield (TEY)", 100.02, 180.0, 133.50)
-            units =  "MWH"
+            units =  "mg/m3"
 
         if st.button("Predict emissions", type="primary"):
             try:
