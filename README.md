@@ -21,7 +21,7 @@
 The notebook identifies these columns:
 
 - Inputs: `AT`, `AP`, `AH`, `AFDP`, `GTEP`, `TIT`, `TAT`, `CDP`
-"- Targets: `CO`, `NOX`, `TEY`
+- Targets: `CO`, `NOX`, `TEY`
 
 The `Unnamed: 0` column is dropped if present.
 
